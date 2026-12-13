@@ -9,6 +9,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.0.1] - 2026-12-13
+
+### Security
+
+- Updated `cross-spawn` from 7.0.3 to 7.1.2 to fix a Windows command-injection issue ([GHSA-w3gc-668g-rf8f](https://github.com/advisories/GHSA-w3gc-668g-rf8f), CVE-2026-137197). It is a transitive dev dependency (via `eslint` and `foreground-child`), so the site itself was not exposed.
+
 ## [1.0.0] - 2026-05-18
 
 ### Added
