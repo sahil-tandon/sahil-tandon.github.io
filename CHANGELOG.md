@@ -9,6 +9,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.0.2] - 2026-12-13
+
+### Fixed
+
+- Fixed the GitHub Pages deploy, which failed at `npm ci` with ERESOLVE after the React 19 upgrade: `@next/third-parties` 15.0.1 only accepted React 18 as a peer. Bumped it to 15.5.29, which accepts React 19.
+
+### Security
+
+- Upgraded `next` from 15.1.6 to 15.5.29 (and `eslint-config-next` to match), clearing the open Next.js advisories on the 15.x line. Most target server features (middleware, Server Actions, image optimization) that this static export does not use in production. Stayed on 15 to avoid the breaking Next 16 migration.
+
 ## [1.0.1] - 2026-12-13
 
 ### Security
